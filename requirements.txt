@@ -1,0 +1,11 @@
+Flask>=3.0
+PyJWT>=2.8
+cryptography>=42
+numpy>=1.26
+opencv-python-headless>=4.8   # needs FaceDetectorYN / FaceRecognizerSF (YuNet 2023mar requires 4.8+)
+openpyxl>=3.1
+reportlab>=4.0
+onnxruntime>=1.17             # only needed for the optional passive anti-spoof model
+waitress>=3.0                 # production WSGI server (threaded; required for live SSE notifications)
+pytest>=8                     # tests only
+playwright>=1.45              # UI tests only

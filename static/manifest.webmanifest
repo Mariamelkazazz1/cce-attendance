@@ -1,0 +1,11 @@
+{
+  "name": "C.C.E - Cooperative Consulting Engineers",
+  "short_name": "C.C.E",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07090a",
+  "theme_color": "#07090a",
+  "icons": [
+    { "src": "/img/cce-logo.jpeg", "sizes": "422x360", "type": "image/jpeg", "purpose": "any" }
+  ]
+}
